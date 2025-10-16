@@ -1,18 +1,2 @@
 Q1) What is the difference between Git and GitHub?
-A1) Git is a distributed version control system you run locally to track and manage changes to files.
-    GitHub is a hosting service for Git repositories that adds collaboration features (pull requests, issues, CI, permissions).
-    Git = tool. GitHub = platform built around Git.
-
-Q2) What’s the difference between `git add <file>`, `git add .`, and `git add -A`?
-A2) - `git add <file>`: stage exactly the path(s) you name.
-    - `git add .`     : stage new/modified/deleted changes in the *current directory and below*.
-    - `git add -A`    : stage new/modified/deleted changes across the *entire repository*.
-
-Q3) What does `git push` do? What does `git pull` do?
-A3) - `git push` uploads your local commits to the remote branch (e.g., origin/git-homework).
-    - `git pull` fetches from the remote and then integrates into your current branch
-      (merge by default; `git pull --rebase` rebases your local commits on top of the fetched work).
-
-Q4) What’s the difference between fetch and pull?
-A4) - `git fetch` downloads updates into remote-tracking branches without changing your working branch.
-    - `git pull` = `fetch` + update of your current branch (merge or rebase), changing your working tree.
+A1) Think of Git as the tool and GitHub as the website. Git runs on your machine to track versions of your files, let you commit changes, branch, and merge. GitHub is a hosting service for Git repositories that adds teamwork features—pull requests, code review, issues, permissions, and automations. You can use Git without GitHub, but GitHub uses Git under the hood to help people collaborate.
