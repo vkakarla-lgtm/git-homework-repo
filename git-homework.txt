@@ -12,3 +12,7 @@ Q3) What does `git push` do? What does `git pull` do?
 A3) - `git push` uploads your local commits to the remote branch (e.g., origin/git-homework).
     - `git pull` fetches from the remote and then integrates into your current branch
       (merge by default; `git pull --rebase` rebases your local commits on top of the fetched work).
+
+Q4) What’s the difference between fetch and pull?
+A4) - `git fetch` downloads updates into remote-tracking branches without changing your working branch.
+    - `git pull` = `fetch` + update of your current branch (merge or rebase), changing your working tree.
