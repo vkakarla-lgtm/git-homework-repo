@@ -7,3 +7,8 @@ Q2) What’s the difference between `git add <file>`, `git add .`, and `git add 
 A2) - `git add <file>`: stage exactly the path(s) you name.
     - `git add .`     : stage new/modified/deleted changes in the *current directory and below*.
     - `git add -A`    : stage new/modified/deleted changes across the *entire repository*.
+
+Q3) What does `git push` do? What does `git pull` do?
+A3) - `git push` uploads your local commits to the remote branch (e.g., origin/git-homework).
+    - `git pull` fetches from the remote and then integrates into your current branch
+      (merge by default; `git pull --rebase` rebases your local commits on top of the fetched work).
