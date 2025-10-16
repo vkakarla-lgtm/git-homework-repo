@@ -2,3 +2,8 @@ Q1) What is the difference between Git and GitHub?
 A1) Git is a distributed version control system you run locally to track and manage changes to files.
     GitHub is a hosting service for Git repositories that adds collaboration features (pull requests, issues, CI, permissions).
     Git = tool. GitHub = platform built around Git.
+
+Q2) What’s the difference between `git add <file>`, `git add .`, and `git add -A`?
+A2) - `git add <file>`: stage exactly the path(s) you name.
+    - `git add .`     : stage new/modified/deleted changes in the *current directory and below*.
+    - `git add -A`    : stage new/modified/deleted changes across the *entire repository*.
