@@ -6,3 +6,8 @@ A2)
 - `git add <file>`: stage exactly the file(s) you name—surgical and safe.
 - `git add .`: stage all changes in the current directory and below (new, modified, and deleted files). It won’t see changes outside your current folder.
 - `git add -A`: stage all changes across the entire repo, including deletions, no matter where you are. It’s the “catch everything” option.
+
+Q3) What does git push do? What does git pull do?
+A3) 
+- `git push` uploads your local commits to the remote branch (e.g., GitHub). It’s how your work gets shared online.
+- `git pull` brings new commits down from the remote and integrates them into your current branch in one step (it’s basically `fetch` + `merge` or `rebase` depending on your settings). Use it to stay up to date with teammates’ changes.
