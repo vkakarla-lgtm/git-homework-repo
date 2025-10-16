@@ -1,2 +1,8 @@
 Q1) What is the difference between Git and GitHub?
 A1) Think of Git as the tool and GitHub as the website. Git runs on your machine to track versions of your files, let you commit changes, branch, and merge. GitHub is a hosting service for Git repositories that adds teamwork features—pull requests, code review, issues, permissions, and automations. You can use Git without GitHub, but GitHub uses Git under the hood to help people collaborate.
+
+Q2) What’s the difference between ‘git add <file>’, ‘git add .’, and ‘git add -A’?
+A2) 
+- `git add <file>`: stage exactly the file(s) you name—surgical and safe.
+- `git add .`: stage all changes in the current directory and below (new, modified, and deleted files). It won’t see changes outside your current folder.
+- `git add -A`: stage all changes across the entire repo, including deletions, no matter where you are. It’s the “catch everything” option.
